@@ -1,0 +1,1 @@
+model_name = "cross-encoder/nli-deberta-v3-base"

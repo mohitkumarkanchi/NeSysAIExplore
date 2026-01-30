@@ -1,0 +1,9 @@
+pymupdf
+spacy
+networkx
+matplotlib
+transformers
+torch
+textattack
+fastapi
+uvicorn

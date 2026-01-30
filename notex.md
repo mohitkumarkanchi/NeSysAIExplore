@@ -1,0 +1,1 @@
+Without an LLM, the engine uses Perturbations. It systematically tweaks your policy clauses to see which change makes your NLI logic engine flip its answer (e.g., changing "Must" to "May" or "Employees" to "Staff").
